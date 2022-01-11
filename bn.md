@@ -23,5 +23,5 @@ def __cinit__(self,int batch_size,
   - usually used after each feed forward or back propagation or both
 - ```def clip(self, float threshold, float norm)```
   - clipping gradient applied to this layer (it should not be usually used for normalization layers)
-  - @_threshold_ the threashold used for the clipping
+  - @_threshold_ the threshold used for the clipping
   - @_norm_ the normalization parameter
