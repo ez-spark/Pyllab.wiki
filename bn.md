@@ -1,6 +1,10 @@
 The _bn_ class is a layer that can be used inside the _model_ class and more specifically is included inside _cl_ layers to define group normalization layers and inside _fcl_ layers to define normalization layers. The _model_ class doesn't accept any _bn_ class not within _bn_ or _fcl_.
 ``` 
-def __cinit__(self,int batch_size,int vector_input_dimension, bint does_have_learning_parameters = True, bint does_have_arrays = True, bint is_only_for_feedforward = False):
+def __cinit__(self,int batch_size,
+                   int vector_input_dimension, 
+                   bint does_have_learning_parameters = True, 
+                   bint does_have_arrays = True, 
+                   bint is_only_for_feedforward = False):
 ```
 - @_batch_size_ indicates group dimension of the inputs that must be normalized. For example, in a group normalization case it indicates the channels that must be normalized to each other.
 
